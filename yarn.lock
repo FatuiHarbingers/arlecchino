@@ -80,7 +80,7 @@ __metadata:
     "@skyra/i18next-backend": ^2.0.6
     "@types/node": ^26.6.11
     bullmq: ^3.16.2
-    discord-api-types: ^0.38.60
+    discord-api-types: ^0.38.62
     eslint: ^10.16.0
     i18next: ^22.5.1
     i18next-fs-backend: ^2.7.3
@@ -1726,10 +1726,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.60":
-  version: 0.38.60
-  resolution: "discord-api-types@npm:0.38.60"
-  checksum: dffe722d0812349575e1815ce97a5738a9ceec87c492062c0a1267de71eef328d136caf3deb70da05b77a6945da9ba8357ed65056930cc1543513e43e4935792
+"discord-api-types@npm:^0.38.62":
+  version: 0.38.62
+  resolution: "discord-api-types@npm:0.38.62"
+  checksum: f08a9b74c0cae114b5c232a55c3f86abf5a18acccf73dd8f1607046055a3bb770ccc86471d73fabdad30b1123877bee852a9a1cb0f5622a7ea1539f5586531f2
   languageName: node
   linkType: hard
 
