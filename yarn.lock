@@ -30,7 +30,7 @@ __metadata:
     "@discordjs/ws": ^0.8.3
     "@types/node": ^26.6.12
     eslint: ^10.17.0
-    rimraf: ^6.1.5
+    rimraf: ^6.1.6
     typescript: ^6.0.3
   languageName: unknown
   linkType: soft
@@ -44,7 +44,7 @@ __metadata:
     "@yarnpkg/pnpify": ^4.1.8
     eslint: ^10.17.0
     prisma: ^4.16.2
-    rimraf: ^6.1.5
+    rimraf: ^6.1.6
     typescript: ^6.0.3
   languageName: unknown
   linkType: soft
@@ -55,7 +55,7 @@ __metadata:
   dependencies:
     "@types/node": ^26.6.12
     eslint: ^10.17.0
-    rimraf: ^6.1.5
+    rimraf: ^6.1.6
     ts-dotenv: ^0.9.1
     typescript: ^6.0.3
   languageName: unknown
@@ -426,6 +426,13 @@ __metadata:
   version: 1.1.0
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
   checksum: 6985982c2d84de5af54369b77f973a1829e5e2313749b4438445f5b23bd054d2e84763a32eccc41fd71a1b28327d489df9f5c49d0a35cce853494913d993ae18
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
+  version: 1.1.9
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
+  checksum: 7e65d9e74c46787c663f58f085b97f2e78dbd90dbf09aeff574275b548a9a0b8e57a530c93115b945ffe8e21f2bdd632fb77b75709589674b7aa1e452260ac75
   languageName: node
   linkType: hard
 
@@ -1256,7 +1263,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^8.76.0
     "@typescript-eslint/parser": ^8.76.0
     eslint: ^10.17.0
-    rimraf: ^6.1.5
+    rimraf: ^6.1.6
     typescript: ^6.0.3
   languageName: unknown
   linkType: soft
@@ -2100,13 +2107,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^15.0.3":
-  version: 15.0.3
-  resolution: "glob@npm:15.0.3"
+"glob@npm:^15.0.9":
+  version: 15.0.9
+  resolution: "glob@npm:15.0.9"
   dependencies:
-    minimatch: ^11.0.12
-    path-scurry: ^4.1.0
-  checksum: 9d53a2080c092ebc3e5a6b44bfe08e84d41fb4bdafa8cea42ff93a5e5f0cf1fac0408b294cf7fe03e0822b3cf910a078ca63b504a1ffdcae3232ba8f9df35b04
+    minimatch: ^11.0.19
+    path-scurry: ^4.1.4
+  checksum: e3301a7f90960f24aa38f98c07b3a3579b60d5bf3d9abf14e4f18aa7d9fb95f51645f8d0c24fcd725925f19c45c7638d46fbd937da2b680aa494fae94dcf5218
   languageName: node
   linkType: hard
 
@@ -2691,13 +2698,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.12":
-  version: 11.0.13
-  resolution: "minimatch@npm:11.0.13"
+"minimatch@npm:^11.0.19":
+  version: 11.0.20
+  resolution: "minimatch@npm:11.0.20"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": ^1.1.0
+    "@isaacs/nonrecursive-glob-match": ^1.1.8
     brace-expansion: ^5.0.12
-  checksum: 254ce06890b6aa00aeeaefae088bfc257ef3b7ad61070c7f07344fdfce3297fa57ca8514b7469996cf393664a4bb0ef4215c2795ef634ebe6a7a9f82b2453eb3
+  checksum: 03341d25431bdbe35a4a6c70b871a12fc5763a723525ea857b7ed549117ac30f1f3ba2325a290dfbe10769ee79d79f6ae66bae92fc0158fed7f905d1a203d737
   languageName: node
   linkType: hard
 
@@ -3070,10 +3077,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.0":
-  version: 4.1.1
-  resolution: "path-scurry@npm:4.1.1"
-  checksum: 6953502a897359afe104ca964e6f3b73f91ae7e7065baadf61bca45c0a441801c8aa6b9a3152b23fbb0bcb9195ea9f14a61428df93d587ce1b13deb58a63d87e
+"path-scurry@npm:^4.1.4":
+  version: 4.1.4
+  resolution: "path-scurry@npm:4.1.4"
+  checksum: a356c8cd7d2ce6ad218f37b4359d6ff6e7eb4352b80825cfe3c95383094b374bb74efbd0182a4133a61649ca3493924af3def5032c69a069dab58e9b17ef069e
   languageName: node
   linkType: hard
 
@@ -3288,15 +3295,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:^6.1.5":
-  version: 6.1.5
-  resolution: "rimraf@npm:6.1.5"
+"rimraf@npm:^6.1.6":
+  version: 6.1.6
+  resolution: "rimraf@npm:6.1.6"
   dependencies:
-    glob: ^15.0.3
+    glob: ^15.0.9
     package-json-from-dist: ^1.0.1
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 4aba6663fe5691d4f228f76f35ca5cf1761007c633d3f01b42b6954db59b0fd5a47415f320831426ea2165e0f55c7a2122e9c1ee3b2bce8277a6e9da095aaa85
+  checksum: 8dbabc65bd229941cecfc1569f1e59da17d61c387166668dc67d9c04cd75552fba8d7ea631635a238ca47fc46228d5fba0567ea5d827c920b5c6f1dbacc0aecc
   languageName: node
   linkType: hard
 
