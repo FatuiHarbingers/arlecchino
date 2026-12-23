@@ -69,7 +69,7 @@ __metadata:
     "@arlecchino/prisma": "workspace:^"
     "@arlecchino/secrets": "workspace:^"
     "@bitomic/logger": ^1.1.0
-    "@discordjs/builders": ^1.15.0
+    "@discordjs/builders": ^1.16.0
     "@discordjs/formatters": ^0.6.2
     "@quority/activity": ^1.1.2
     "@quority/core": ^4.0.4
@@ -175,18 +175,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/builders@npm:^1.15.0":
-  version: 1.15.0
-  resolution: "@discordjs/builders@npm:1.15.0"
+"@discordjs/builders@npm:^1.16.0":
+  version: 1.16.0
+  resolution: "@discordjs/builders@npm:1.16.0"
   dependencies:
     "@discordjs/formatters": ^0.6.2
     "@discordjs/util": ^1.2.0
     "@sapphire/shapeshift": ^4.0.0
-    discord-api-types: ^0.38.50
+    discord-api-types: ^0.38.64
     fast-deep-equal: ^3.1.3
     ts-mixer: ^6.0.4
     tslib: ^2.6.3
-  checksum: 6ed5ccc2f364045f8ffa24fb2d31df82b2de9a2348c6ab4d3117abecd6e2d17ef1a3d5125511f6043562059a3ed06708825f9a348153d896c6a2eacf0417c539
+  checksum: ddfed021ec75b4807d57321b475fc2543fc30c6bbe6bcec8d37b70af80636a6507137c470348ca73adbbfed14fe9dd701e58dc96123e94d55bef3cbb5103ddef
   languageName: node
   linkType: hard
 
@@ -1712,13 +1712,6 @@ __metadata:
   version: 0.38.34
   resolution: "discord-api-types@npm:0.38.34"
   checksum: d761ac5bde0ad012aa889ebd4d4b9ed077996ac94160d6be7d291b1ae9e2fee5d619a321324dea8921b30fb521ec90a72d57b6d311dc490de1e62583c62b27a2
-  languageName: node
-  linkType: hard
-
-"discord-api-types@npm:^0.38.50":
-  version: 0.38.57
-  resolution: "discord-api-types@npm:0.38.57"
-  checksum: 5618a8b259cd71e1dd61923c23f49d9863e2dba5d30d393411acdc04be941b380aa367e7cbfd28e747e81e2b992572d76a3cff87a4ea39ef9138bb80e8baf626
   languageName: node
   linkType: hard
 
