@@ -83,7 +83,7 @@ __metadata:
     discord-api-types: ^0.38.65
     eslint: ^10.17.0
     i18next: ^22.5.1
-    i18next-fs-backend: ^2.7.4
+    i18next-fs-backend: ^2.7.5
     ico-to-png: ^0.2.2
     ioredis: ^5.11.1
     typescript: ^6.0.3
@@ -2268,10 +2268,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next-fs-backend@npm:^2.7.4":
-  version: 2.7.4
-  resolution: "i18next-fs-backend@npm:2.7.4"
-  checksum: d4da346d916a5d12ab3c20edd4b4dfcfbe90f459728ae939a9bf4ca863ef8161a6fedd7a582b3476fe6738c42ac42604a0e7e4dc0267a8308485607b53699d41
+"i18next-fs-backend@npm:^2.7.5":
+  version: 2.7.5
+  resolution: "i18next-fs-backend@npm:2.7.5"
+  checksum: c8059145902e1cacbc487da859228372636bebc0de1cbcfc6bc5ada06d26e8cc727718007456f5a2ae514d087d4b061325b65185b1387df39977d1fb2e764c98
   languageName: node
   linkType: hard
 
