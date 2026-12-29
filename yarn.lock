@@ -30,7 +30,7 @@ __metadata:
     "@discordjs/ws": ^0.8.3
     "@types/node": ^26.6.12
     eslint: ^10.17.0
-    rimraf: ^6.1.6
+    rimraf: ^6.1.7
     typescript: ^6.0.3
   languageName: unknown
   linkType: soft
@@ -44,7 +44,7 @@ __metadata:
     "@yarnpkg/pnpify": ^4.1.8
     eslint: ^10.17.0
     prisma: ^4.16.2
-    rimraf: ^6.1.6
+    rimraf: ^6.1.7
     typescript: ^6.0.3
   languageName: unknown
   linkType: soft
@@ -55,7 +55,7 @@ __metadata:
   dependencies:
     "@types/node": ^26.6.12
     eslint: ^10.17.0
-    rimraf: ^6.1.6
+    rimraf: ^6.1.7
     ts-dotenv: ^0.9.1
     typescript: ^6.0.3
   languageName: unknown
@@ -429,10 +429,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
-  version: 1.1.9
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
-  checksum: 7e65d9e74c46787c663f58f085b97f2e78dbd90dbf09aeff574275b548a9a0b8e57a530c93115b945ffe8e21f2bdd632fb77b75709589674b7aa1e452260ac75
+"@isaacs/nonrecursive-glob-match@npm:^1.1.14":
+  version: 1.1.14
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.14"
+  checksum: cd169ee5421690002dd0f720aeaa602f6cb973d06990b76533f8f61024155e3d07ba62ac1c19ca194c611139ae650873ce5782af1f8d3d8764667c5f333a7016
   languageName: node
   linkType: hard
 
@@ -1271,7 +1271,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^8.79.0
     "@typescript-eslint/parser": ^8.79.0
     eslint: ^10.17.0
-    rimraf: ^6.1.6
+    rimraf: ^6.1.7
     typescript: ^6.0.3
   languageName: unknown
   linkType: soft
@@ -1324,6 +1324,15 @@ __metadata:
   dependencies:
     balanced-match: ^4.0.2
   checksum: eed95008709cb43e41945d4a4c0427a859ddaa798880bdd36497a719b1487fd9481afaa14f202c232a594a27c21f5c0de196a37994a6e6eed4f680913d5363d3
+  languageName: node
+  linkType: hard
+
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
+  dependencies:
+    balanced-match: ^4.0.2
+  checksum: f9422d82137ae52f7a53b6eee170d4d844350947726300ef042092a20226521aa704e810d17e2ee9fe8ccee763b8f7fead34f33ed7f1614106e920ab45f55805
   languageName: node
   linkType: hard
 
@@ -2115,13 +2124,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^15.0.9":
-  version: 15.0.9
-  resolution: "glob@npm:15.0.9"
+"glob@npm:^15.0.19":
+  version: 15.0.19
+  resolution: "glob@npm:15.0.19"
   dependencies:
-    minimatch: ^11.0.19
-    path-scurry: ^4.1.4
-  checksum: e3301a7f90960f24aa38f98c07b3a3579b60d5bf3d9abf14e4f18aa7d9fb95f51645f8d0c24fcd725925f19c45c7638d46fbd937da2b680aa494fae94dcf5218
+    minimatch: ^11.0.30
+    path-scurry: ^4.1.8
+  checksum: 19c8b0a585c45e4a2ca359960c0a046f61e7e9f34c5b6290a7ea99230456299d7d548aa9479abf860a85f65ce1952d175d1bb7945de93660fc0a64ab2dc3c5a6
   languageName: node
   linkType: hard
 
@@ -2706,13 +2715,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.19":
-  version: 11.0.20
-  resolution: "minimatch@npm:11.0.20"
+"minimatch@npm:^11.0.30":
+  version: 11.0.30
+  resolution: "minimatch@npm:11.0.30"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": ^1.1.8
-    brace-expansion: ^5.0.12
-  checksum: 03341d25431bdbe35a4a6c70b871a12fc5763a723525ea857b7ed549117ac30f1f3ba2325a290dfbe10769ee79d79f6ae66bae92fc0158fed7f905d1a203d737
+    "@isaacs/nonrecursive-glob-match": ^1.1.14
+    brace-expansion: ^5.1.6
+  checksum: 597beb7dd82657c66332b2c47992e88a1478a4c7ff90ebfc4a89313901b5875e365da90351585d1f0c41f1487679b75f1795570c3f54f4d5b9a72d2f716409ae
   languageName: node
   linkType: hard
 
@@ -3085,10 +3094,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.4":
-  version: 4.1.4
-  resolution: "path-scurry@npm:4.1.4"
-  checksum: a356c8cd7d2ce6ad218f37b4359d6ff6e7eb4352b80825cfe3c95383094b374bb74efbd0182a4133a61649ca3493924af3def5032c69a069dab58e9b17ef069e
+"path-scurry@npm:^4.1.8":
+  version: 4.1.8
+  resolution: "path-scurry@npm:4.1.8"
+  checksum: 02ca72a32586ec9ca6e4f6d938a75bfbb49c10207b7d9d648df1d34934f9ba16ba309e3d3181562cbdfac4d4e460ad35abe805da9b717efe4fffc1158661ba70
   languageName: node
   linkType: hard
 
@@ -3303,15 +3312,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:^6.1.6":
-  version: 6.1.6
-  resolution: "rimraf@npm:6.1.6"
+"rimraf@npm:^6.1.7":
+  version: 6.1.7
+  resolution: "rimraf@npm:6.1.7"
   dependencies:
-    glob: ^15.0.9
+    glob: ^15.0.19
     package-json-from-dist: ^1.0.1
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 8dbabc65bd229941cecfc1569f1e59da17d61c387166668dc67d9c04cd75552fba8d7ea631635a238ca47fc46228d5fba0567ea5d827c920b5c6f1dbacc0aecc
+  checksum: 79e170d06e722e2b2e46da211111b728171ca18160db53e67c9cfe6d76679785974f7ffae815f75840123203dea8373e1fd7d965c8576eb0776f5ff29b171afd
   languageName: node
   linkType: hard
 
